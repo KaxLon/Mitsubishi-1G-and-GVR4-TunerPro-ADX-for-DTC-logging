@@ -1,3 +1,5 @@
+<img width="800" height="1019" alt="logger_connect" src="https://github.com/user-attachments/assets/1e13b787-4001-4f4f-9dad-fb444730d920" />
+<img width="1024" height="768" alt="1G Logger Kabel" src="https://github.com/user-attachments/assets/cd931204-a528-4c5c-8615-5dc2b458c65d" />
 # Mitsubishi-1G-and-GVR4-TunerPro-ADX-for-DTC-logging
 Mitsubishi 1G and GVR4 TunerPro ADX for DTC logging and clearing check engine codes
 
