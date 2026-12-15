@@ -1,0 +1,394 @@
+<ADXFORMAT version="1.01">
+  <!-- Written 02/15/2014 22:04:20 -->
+  <ADXHEADER>
+    <guid>1c109259-51e3-44a0-90a0-fc99e31d7f3e</guid>
+    <flags>0x10001</flags>
+    <objectcount>48</objectcount>
+    <userversion>1.0</userversion>
+    <author>Kim H. aka KaxLon</author>
+    <desc>DTC error code ADX&#013;&#010;Read, Clear, and log ECU error codes&#013;&#010;&#013;&#010;Created by KiM Hulkkonen (KaxLon)&#013;&#010;Contact info: gvr4@kaxlon.com&#013;&#010;&#013;&#010;Ver 1.0&#013;&#010;2014-02-15&#013;&#010;Added full DTC error code functionality&#013;&#010;&#013;&#010;&#013;&#010;&#013;&#010;&#013;&#010;RESPECT TO ALL ECU FREAKS!&#013;&#010;</desc>
+    <baud>1952</baud>
+    <DEFAULTS datasizeinbits="8" sigdigits="2" outputtype="3" baud="0" signed="0" lsbfirst="0" float="0" />
+    <monitorcmd>Serial Link Te</monitorcmd>
+  </ADXHEADER>
+
+  <ADXBITMASK id="Oxygen Sensor " idhash="0x79671333" title="Oxygen Sensor DTC">
+    <parentcmdidhash>0x06E3122A</parentcmdidhash>
+    <truestring>ERROR</truestring>
+    <falsestring>OK</falsestring>
+    <ALARMONSET color="0x000000FF" />
+    <ALARMONNOTSET color="0x0000FF00" />
+    <packetoffset>0x00</packetoffset>
+    <operand>0x00000001</operand>
+    <bitop>AND</bitop>
+    <result>0x00000001</result>
+  </ADXBITMASK>
+
+  <ADXBITMASK id="Mass Air Flow " idhash="0xE6BF8520" title="Mass Air Flow Sensor DTC">
+    <parentcmdidhash>0x06E3122A</parentcmdidhash>
+    <truestring>ERROR</truestring>
+    <falsestring>OK</falsestring>
+    <ALARMONSET color="0x000000FF" />
+    <ALARMONNOTSET color="0x0000FF00" />
+    <packetoffset>0x00</packetoffset>
+    <operand>0x00000002</operand>
+    <bitop>AND</bitop>
+    <result>0x00000002</result>
+  </ADXBITMASK>
+
+  <ADXBITMASK id="Intake Air Tem" idhash="0x1901708C" title="Intake Air Temperature Sensor DTC">
+    <parentcmdidhash>0x06E3122A</parentcmdidhash>
+    <truestring>ERROR</truestring>
+    <falsestring>OK</falsestring>
+    <ALARMONSET color="0x000000FF" />
+    <ALARMONNOTSET color="0x0000FF00" />
+    <packetoffset>0x00</packetoffset>
+    <operand>0x00000004</operand>
+    <bitop>AND</bitop>
+    <result>0x00000004</result>
+  </ADXBITMASK>
+
+  <ADXBITMASK id="Throttle Posit" idhash="0x40B6AD2C" title="Throttle Position Sensor DTC">
+    <parentcmdidhash>0x06E3122A</parentcmdidhash>
+    <truestring>ERROR</truestring>
+    <falsestring>OK</falsestring>
+    <ALARMONSET color="0x000000FF" />
+    <ALARMONNOTSET color="0x0000FF00" />
+    <packetoffset>0x00</packetoffset>
+    <operand>0x00000008</operand>
+    <bitop>AND</bitop>
+    <result>0x00000008</result>
+  </ADXBITMASK>
+
+  <ADXBITMASK id="ISC Motor Posi" idhash="0x4C8930ED" title="ISC Motor Position Sensor DLC">
+    <parentcmdidhash>0x06E3122A</parentcmdidhash>
+    <truestring>ERROR</truestring>
+    <falsestring>OK</falsestring>
+    <ALARMONSET color="0x000000FF" />
+    <ALARMONNOTSET color="0x0000FF00" />
+    <packetoffset>0x00</packetoffset>
+    <operand>0x00000010</operand>
+    <bitop>AND</bitop>
+    <result>0x00000010</result>
+  </ADXBITMASK>
+
+  <ADXBITMASK id="Engine Coolant" idhash="0x0E192826" title="Engine Coolant Sensor DTC">
+    <parentcmdidhash>0x06E3122A</parentcmdidhash>
+    <truestring>ERROR</truestring>
+    <falsestring>OK</falsestring>
+    <ALARMONSET color="0x000000FF" />
+    <ALARMONNOTSET color="0x0000FF00" />
+    <packetoffset>0x00</packetoffset>
+    <operand>0x00000020</operand>
+    <bitop>AND</bitop>
+    <result>0x00000020</result>
+  </ADXBITMASK>
+
+  <ADXBITMASK id="Crank Angle Se" idhash="0xDBB863B2" title="Crank Angle Sensor DTC">
+    <parentcmdidhash>0x06E3122A</parentcmdidhash>
+    <truestring>ERROR</truestring>
+    <falsestring>OK</falsestring>
+    <ALARMONSET color="0x000000FF" />
+    <ALARMONNOTSET color="0x0000FF00" />
+    <packetoffset>0x00</packetoffset>
+    <operand>0x00000040</operand>
+    <bitop>AND</bitop>
+    <result>0x00000040</result>
+  </ADXBITMASK>
+
+  <ADXBITMASK id="Top Dead Senso" idhash="0xB63B1DBD" title="Top Dead Sensor DTC">
+    <parentcmdidhash>0x06E3122A</parentcmdidhash>
+    <truestring>ERROR</truestring>
+    <falsestring>OK</falsestring>
+    <ALARMONSET color="0x000000FF" />
+    <ALARMONNOTSET color="0x0000FF00" />
+    <packetoffset>0x00</packetoffset>
+    <operand>0x00000080</operand>
+    <bitop>AND</bitop>
+    <result>0x00000080</result>
+  </ADXBITMASK>
+
+  <ADXBITMASK id="Vehicle Speed " idhash="0x75C983CB" title="Vehicle Speed Sensor DTC">
+    <desc>Reed Switch</desc>
+    <parentcmdidhash>0x46E317FB</parentcmdidhash>
+    <truestring>ERROR</truestring>
+    <falsestring>OK</falsestring>
+    <ALARMONSET color="0x000000FF" />
+    <ALARMONNOTSET color="0x0000FF00" />
+    <packetoffset>0x00</packetoffset>
+    <operand>0x00000001</operand>
+    <bitop>AND</bitop>
+    <result>0x00000001</result>
+  </ADXBITMASK>
+
+  <ADXBITMASK id="Barometer Sens" idhash="0x8C4FA315" title="Barometer Sensor DTC">
+    <parentcmdidhash>0x46E317FB</parentcmdidhash>
+    <truestring>ERROR</truestring>
+    <falsestring>OK</falsestring>
+    <ALARMONSET color="0x000000FF" />
+    <ALARMONNOTSET color="0x0000FF00" />
+    <packetoffset>0x00</packetoffset>
+    <operand>0x00000002</operand>
+    <bitop>AND</bitop>
+    <result>0x00000002</result>
+  </ADXBITMASK>
+
+  <ADXBITMASK id="Knock Sensor D" idhash="0x09814214" title="Knock Sensor DTC">
+    <parentcmdidhash>0x46E317FB</parentcmdidhash>
+    <truestring>ERROR</truestring>
+    <falsestring>OK</falsestring>
+    <ALARMONSET color="0x000000FF" />
+    <ALARMONNOTSET color="0x0000FF00" />
+    <packetoffset>0x00</packetoffset>
+    <operand>0x00000004</operand>
+    <bitop>AND</bitop>
+    <result>0x00000004</result>
+  </ADXBITMASK>
+
+  <ADXBITMASK id="Injector Circu" idhash="0x55CEA9E1" title="Injector Circuit DTC">
+    <parentcmdidhash>0x46E317FB</parentcmdidhash>
+    <truestring>ERROR</truestring>
+    <falsestring>OK</falsestring>
+    <ALARMONSET color="0x000000FF" />
+    <ALARMONNOTSET color="0x0000FF00" />
+    <packetoffset>0x00</packetoffset>
+    <operand>0x00000008</operand>
+    <bitop>AND</bitop>
+    <result>0x00000008</result>
+  </ADXBITMASK>
+
+  <ADXBITMASK id="Fuel Pump Rela" idhash="0x01BBDB62" title="Fuel Pump Relay DTC">
+    <parentcmdidhash>0x46E317FB</parentcmdidhash>
+    <truestring>ERROR</truestring>
+    <falsestring>OK</falsestring>
+    <ALARMONSET color="0x000000FF" />
+    <ALARMONNOTSET color="0x0000FF00" />
+    <packetoffset>0x00</packetoffset>
+    <operand>0x00000010</operand>
+    <bitop>AND</bitop>
+    <result>0x00000010</result>
+  </ADXBITMASK>
+
+  <ADXBITMASK id="Exhaust Gas Te" idhash="0x84590570" title="Exhaust Gas Temperature Sensor DTC">
+    <parentcmdidhash>0x46E317FB</parentcmdidhash>
+    <truestring>ERROR</truestring>
+    <falsestring>OK</falsestring>
+    <ALARMONSET color="0x000000FF" />
+    <ALARMONNOTSET color="0x0000FF00" />
+    <packetoffset>0x00</packetoffset>
+    <operand>0x00000020</operand>
+    <bitop>AND</bitop>
+    <result>0x00000020</result>
+  </ADXBITMASK>
+
+  <ADXBITMASK id="Ignition Coil " idhash="0x1228C669" title="Ignition Coil DTC">
+    <parentcmdidhash>0x46E317FB</parentcmdidhash>
+    <truestring>ERROR</truestring>
+    <falsestring>OK</falsestring>
+    <ALARMONSET color="0x000000FF" />
+    <ALARMONNOTSET color="0x0000FF00" />
+    <packetoffset>0x00</packetoffset>
+    <operand>0x00000040</operand>
+    <bitop>AND</bitop>
+    <result>0x00000040</result>
+  </ADXBITMASK>
+
+  <ADXBITMASK id="Ignition Circu" idhash="0x182B08A9" title="Ignition Circuit DTC">
+    <parentcmdidhash>0x46E317FB</parentcmdidhash>
+    <truestring>ERROR</truestring>
+    <falsestring>OK</falsestring>
+    <ALARMONSET color="0x000000FF" />
+    <ALARMONNOTSET color="0x0000FF00" />
+    <packetoffset>0x00</packetoffset>
+    <operand>0x00000080</operand>
+    <bitop>AND</bitop>
+    <result>0x00000080</result>
+  </ADXBITMASK>
+
+  <ADXBITMASK id="Serial Link Re" idhash="0xF2F1ADB6" title="Serial Link Result">
+    <parentcmdidhash>0xA1C863EB</parentcmdidhash>
+    <truestring>OK</truestring>
+    <falsestring>DOWN</falsestring>
+    <ALARMONSET color="0x000000FF" />
+    <ALARMONNOTSET color="0x0000FF00" />
+    <packetoffset>0x00</packetoffset>
+    <operand>0x00000001</operand>
+    <bitop>AND</bitop>
+    <result>0x00000001</result>
+  </ADXBITMASK>
+
+  <ADXCLISTENSILENCE id="Listen for Sil" idhash="0xBE952928" title="Listen for Silence">
+    <silencelen>0</silencelen>
+    <totaltimeout>1000</totaltimeout>
+  </ADXCLISTENSILENCE>
+
+  <ADXMACRO id="Read all DTC" idhash="0xFB4C1C86" title="Read all DTC" basecmdflags="0x01" repeatcount="1">
+    <NODE commandID="stFaultHisend" repeatcount="1" />
+    <NODE commandID="stFaultHirespo" repeatcount="1" />
+    <NODE commandID="stFaultLosend" repeatcount="1" />
+    <NODE commandID="stFaultLorespo" repeatcount="1" />
+  </ADXMACRO>
+
+  <ADXMACRO id="Clear all stor" idhash="0xDA5DBC43" title="Clear all stored DTC" basecmdflags="0x01" repeatcount="1">
+    <NODE commandID="ClearAllDTCsen" repeatcount="1" />
+    <NODE commandID="ClearAllDTCres" repeatcount="1" />
+  </ADXMACRO>
+
+  <ADXMACRO id="Clear And Read" idhash="0x93E5EBAD" title="Clear And Read All DTC" basecmdflags="0x01" repeatcount="1">
+    <NODE commandID="ClearAllDTCsen" repeatcount="1" />
+    <NODE commandID="ClearAllDTCres" repeatcount="1" />
+    <NODE commandID="Listen for Sil" repeatcount="1" />
+    <NODE commandID="stFaultHisend" repeatcount="1" />
+    <NODE commandID="stFaultHirespo" repeatcount="1" />
+    <NODE commandID="stFaultLosend" repeatcount="1" />
+    <NODE commandID="stFaultLorespo" repeatcount="1" />
+  </ADXMACRO>
+
+  <ADXCSENDCOMMAND id="sep_1" idhash="0x0BD02E55" title="---------------------------------------------------" basecmdflags="0x01">
+    <bytestring size="0x1">F2</bytestring>
+  </ADXCSENDCOMMAND>
+
+  <ADXCSENDCOMMAND id="ClearAllDTCsen" idhash="0xC7C2658A" title="ClearAllDTCsend">
+    <bytestring size="0x1">CA</bytestring>
+  </ADXCSENDCOMMAND>
+
+  <ADXCLISTENPACKET id="ClearAllDTCres" idhash="0xC78AF74A" title="ClearAllDTCresponse" flags="0x00000005">
+    <listentimeout>400</listentimeout>
+    <packetbodylength>1</packetbodylength>
+    <packetoffsetinbody>0</packetoffsetinbody>
+    <packetsize>1</packetsize>
+  </ADXCLISTENPACKET>
+
+  <ADXCSENDCOMMAND id="SerialSend" idhash="0x5A26FC21" title="SerialSend">
+    <bytestring size="0x1">FD</bytestring>
+  </ADXCSENDCOMMAND>
+
+  <ADXCLISTENPACKET id="SerialResponse" idhash="0xA1C863EB" title="SerialResponse" flags="0x00000005">
+    <listentimeout>50</listentimeout>
+    <packetbodylength>1</packetbodylength>
+    <packetoffsetinbody>0</packetoffsetinbody>
+    <packetsize>1</packetsize>
+  </ADXCLISTENPACKET>
+
+  <ADXMACRO id="Serial Link Te" idhash="0xF2F3E9B6" title="Serial Link Test" basecmdflags="0x01" repeatcount="1">
+    <NODE flags="0x00000005" commandID="SerialSend" repeatcount="1" />
+    <NODE flags="0x00000005" commandID="SerialResponse" repeatcount="1" />
+  </ADXMACRO>
+
+  <ADXCSENDCOMMAND id="resLOsend" idhash="0xC7E36CEC" title="resistorStrapLOsend">
+    <bytestring size="0x1">FE</bytestring>
+  </ADXCSENDCOMMAND>
+
+  <ADXCLISTENPACKET id="resLO" idhash="0x29CECC34" title="resistorStrapLOresponse" flags="0x00000005">
+    <listentimeout>400</listentimeout>
+    <packetbodylength>1</packetbodylength>
+    <packetoffsetinbody>0</packetoffsetinbody>
+    <packetsize>1</packetsize>
+  </ADXCLISTENPACKET>
+
+  <ADXCSENDCOMMAND id="resHIsend" idhash="0xFDE36CC2" title="resistorStrapHIsend">
+    <bytestring size="0x1">FF</bytestring>
+  </ADXCSENDCOMMAND>
+
+  <ADXCLISTENPACKET id="resistorStrapH" idhash="0xF839FECF" title="resistorStrapHIresponse" flags="0x00000005">
+    <listentimeout>400</listentimeout>
+    <packetbodylength>1</packetbodylength>
+    <packetoffsetinbody>0</packetoffsetinbody>
+    <packetsize>1</packetsize>
+  </ADXCLISTENPACKET>
+
+  <ADXMACRO id="Resistor Strap" idhash="0x228B553A" title="Resistor Strapping Read" basecmdflags="0x01" repeatcount="1">
+    <NODE commandID="resLOsend" repeatcount="1" />
+    <NODE commandID="resLO" repeatcount="1" />
+    <NODE commandID="resHIsend" repeatcount="1" />
+    <NODE commandID="resistorStrapH" repeatcount="1" />
+  </ADXMACRO>
+
+  <ADXCSENDCOMMAND id="stFaultHisend" idhash="0x59255EAA" title="stFaultHisend">
+    <bytestring size="0x1">3B</bytestring>
+  </ADXCSENDCOMMAND>
+
+  <ADXCLISTENPACKET id="stFaultHirespo" idhash="0x06E3122A" title="stFaultHiresponse" flags="0x00000005">
+    <listentimeout>400</listentimeout>
+    <packetbodylength>1</packetbodylength>
+    <packetoffsetinbody>0</packetoffsetinbody>
+    <packetsize>1</packetsize>
+  </ADXCLISTENPACKET>
+
+  <ADXCSENDCOMMAND id="stFaultLosend" idhash="0xD3255E84" title="stFaultLosend">
+    <bytestring size="0x1">3C</bytestring>
+  </ADXCSENDCOMMAND>
+
+  <ADXCLISTENPACKET id="stFaultLorespo" idhash="0x46E317FB" title="stFaultLoresponse" flags="0x00000005">
+    <listentimeout>400</listentimeout>
+    <packetbodylength>1</packetbodylength>
+    <packetoffsetinbody>0</packetoffsetinbody>
+    <packetsize>1</packetsize>
+  </ADXCLISTENPACKET>
+
+  <ADXCSENDCOMMAND id="sep_2" idhash="0x0BD034F5" title="---------------------------------------------------" basecmdflags="0x01">
+    <bytestring size="0x1">F2</bytestring>
+  </ADXCSENDCOMMAND>
+
+  <ADXCSENDCOMMAND id="inj1OFF" idhash="0x517197F8" title="Turn OFF Injector 1" basecmdflags="0x01">
+    <bytestring size="0x1">FC</bytestring>
+  </ADXCSENDCOMMAND>
+
+  <ADXCSENDCOMMAND id="inj2OFF" idhash="0x5C2197F8" title="Turn OFF Injector 2" basecmdflags="0x01">
+    <bytestring size="0x1">FB</bytestring>
+  </ADXCSENDCOMMAND>
+
+  <ADXCSENDCOMMAND id="inj3OFF" idhash="0x53A197F8" title="Turn OFF Injector 3" basecmdflags="0x01">
+    <bytestring size="0x1">FA</bytestring>
+  </ADXCSENDCOMMAND>
+
+  <ADXCSENDCOMMAND id="inj4OFF" idhash="0x52A197F8" title="Turn OFF Injector 4" basecmdflags="0x01">
+    <bytestring size="0x1">F9</bytestring>
+  </ADXCSENDCOMMAND>
+
+  <ADXCSENDCOMMAND id="sep_3" idhash="0x0BD02BF5" title="---------------------------------------------------" basecmdflags="0x01">
+    <bytestring size="0x1">F2</bytestring>
+  </ADXCSENDCOMMAND>
+
+  <ADXCSENDCOMMAND id="bcsON" idhash="0xB32C9FD4" title="Activate Boost Control Solenoid" basecmdflags="0x01">
+    <bytestring size="0x1">F1</bytestring>
+  </ADXCSENDCOMMAND>
+
+  <ADXCSENDCOMMAND id="egrON" idhash="0x93941FD4" title="Activate EGR Solenoid" basecmdflags="0x01">
+    <bytestring size="0x1">F3</bytestring>
+  </ADXCSENDCOMMAND>
+
+  <ADXCSENDCOMMAND id="fpsON" idhash="0xA4EC9FD4" title="Activate Fuel Pressure Solenoid" basecmdflags="0x01">
+    <bytestring size="0x1">F4</bytestring>
+  </ADXCSENDCOMMAND>
+
+  <ADXCSENDCOMMAND id="purgeON" idhash="0x59BDA531" title="Activate Purge Solenoid" basecmdflags="0x01">
+    <bytestring size="0x1">F5</bytestring>
+  </ADXCSENDCOMMAND>
+
+  <ADXCSENDCOMMAND id="pumpON" idhash="0x8855964E" title="Activate Fuel Pump" basecmdflags="0x01">
+    <bytestring size="0x1">F6</bytestring>
+  </ADXCSENDCOMMAND>
+
+  <ADXLISTVIEW id="DTC List" idhash="0x6D54C3A9" title="DTC List">
+    <entrycount>18</entrycount>
+    <ADXLVENTRY entrytype="0" itemidhash="0x79671333" />
+    <ADXLVENTRY entrytype="0" itemidhash="0xE6BF8520" />
+    <ADXLVENTRY entrytype="0" itemidhash="0x1901708C" />
+    <ADXLVENTRY entrytype="0" itemidhash="0x40B6AD2C" />
+    <ADXLVENTRY entrytype="0" itemidhash="0x4C8930ED" />
+    <ADXLVENTRY entrytype="0" itemidhash="0x0E192826" />
+    <ADXLVENTRY entrytype="0" itemidhash="0xDBB863B2" />
+    <ADXLVENTRY entrytype="0" itemidhash="0xB63B1DBD" />
+    <ADXLVENTRY entrytype="0" itemidhash="0x75C983CB" />
+    <ADXLVENTRY entrytype="0" itemidhash="0x8C4FA315" />
+    <ADXLVENTRY entrytype="0" itemidhash="0x09814214" />
+    <ADXLVENTRY entrytype="0" itemidhash="0x55CEA9E1" />
+    <ADXLVENTRY entrytype="0" itemidhash="0x01BBDB62" />
+    <ADXLVENTRY entrytype="0" itemidhash="0x84590570" />
+    <ADXLVENTRY entrytype="0" itemidhash="0x1228C669" />
+    <ADXLVENTRY entrytype="0" itemidhash="0x182B08A9" />
+    <ADXLVENTRY entrytype="1" flags="0x00000001" title="New Separator" />
+    <ADXLVENTRY entrytype="0" itemidhash="0xF2F1ADB6" />
+  </ADXLISTVIEW>
+</ADXFORMAT>
