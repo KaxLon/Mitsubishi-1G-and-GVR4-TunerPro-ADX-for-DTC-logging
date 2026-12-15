@@ -1,9 +1,5 @@
-<img width="800" height="1019" alt="logger_connect" src="https://github.com/user-attachments/assets/1e13b787-4001-4f4f-9dad-fb444730d920" />
-<img width="1024" height="768" alt="1G Logger Kabel" src="https://github.com/user-attachments/assets/cd931204-a528-4c5c-8615-5dc2b458c65d" />
 # Mitsubishi-1G-and-GVR4-TunerPro-ADX-for-DTC-logging
 Mitsubishi 1G and GVR4 TunerPro ADX for DTC logging and clearing check engine codes
-
-[README.md](https://github.com/user-attachments/files/36342144/README.md)
 # DSM & GVR4 Datalogging Definition (.ADX) for TunerPro RT
 
 A public domain ADX (Acquisition Data Definition) file for **TunerPro RT**, tailored for 1G DSM vehicles and Mitsubishi Galant VR-4 (GVR4). This definition enables real-time monitoring and datalogging of engine parameters via the ALDL/OBD1 interface.
@@ -41,7 +37,7 @@ This definition uses the standard 1952 baud Mitsubishi/DSM ALDL protocol and is 
 ```
 
 #### Required Components & Connections:
-* **Diode (`1N914` or `1N4148`):** Connect between **DB9 Pin 3 (TX)** and **ALDL Pin 1 (DATA)** with the cathode band (black stripe) facing DB9 Pin 3.
+* **Diode (`1N914` or `1N4148` or substitute with any working diode):** Connect between **DB9 Pin 3 (TX)** and **ALDL Pin 1 (DATA)** with the cathode band (black stripe) facing DB9 Pin 3.
 * **Data Receive (`RX`):** Connect **DB9 Pin 2 (RX)** directly to the **ALDL Pin 1 (DATA)** junction.
 * **Pull-down Resistor (`10kΩ`):** Connect between the **ALDL Pin 1 (DATA)** line and **DB9 Pin 5 (GND)**.
 * **Diagnostic Mode Jumper:** Bridge **ALDL Pin 10 (DIAG)** and **ALDL Pin 12 (GND)** together, and connect both to **DB9 Pin 5 (GND)**.
@@ -103,5 +99,5 @@ The file sequentially polls the ECU via `baseMacro` using 1-byte request packets
 
 ## 📄 License & Credits
 
-* **Original Author:** Kim Hulkkonen aka KaxLon (`info@kaxlon.com`) – *Version 0.7 (2015-05-05)*
+* **Original Author:** Kim Hulkkonen aka KaxLon (`kaxlon@hotmail.com`) – *Version 0.7 (2015-05-05)*
 * **License:** Public Domain – Free to use, distribute, and modify.
